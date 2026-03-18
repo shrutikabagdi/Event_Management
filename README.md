@@ -40,9 +40,8 @@ The Event Management System is a web application designed to facilitate the crea
   
 ### Backend Setup ###
 
-1. Clone the repository: <br>
-   `git clone https://github.com/mehreen019/event_management_system.git` <br>
-    `cd event_management_system`
+1. Clone the repository:
+   
 
 2. Set up MySQL database:
     - Create a new database named 'event_management'.
